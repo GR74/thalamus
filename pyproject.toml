@@ -1,0 +1,38 @@
+[project]
+name = "thalamus-epilepsy"
+version = "0.1.0"
+description = "SEEG thalamo-cortical network analysis pipeline for focal epilepsy"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "mne>=1.6",
+    "mne-bids>=0.14",
+    "mne-connectivity>=0.6",
+    "networkx>=3.0",
+    "pyvista>=0.43",
+    "plotly>=5.0",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "pyyaml>=6.0",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+]
+simulation = [
+    "neurolib>=0.7",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

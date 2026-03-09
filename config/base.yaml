@@ -1,0 +1,113 @@
+sampling_rate: 1000
+
+filters:
+  l_freq: 1.0
+  h_freq: 250.0
+  line_freq: 60
+  notch_harmonics: [60, 120, 180]
+
+reference: bipolar  # bipolar | car
+
+time_windows:
+  baseline: [-120, -60]
+  preictal: [-10, 0]
+  onset: [0, 10]
+  propagation: [10, 60]
+  termination_before_end: 20
+
+frequency_bands:
+  delta: [1, 4]
+  theta: [4, 8]
+  alpha: [8, 13]
+  beta: [13, 30]
+  low_gamma: [30, 60]
+  high_gamma: [60, 120]
+  ripple: [120, 250]
+
+tfr:
+  freqs_dense_range: [1, 120]
+  freqs_sparse_range: [120, 250]
+  n_freqs_dense: 60
+  n_freqs_sparse: 10
+  method: morlet
+
+gamma_onset:
+  threshold_k: 2.0
+  min_duration_ms: 300
+  band: [30, 100]
+
+connectivity:
+  metrics: [coh, pli]
+  window_sec: 4.0
+  overlap: 0.75
+
+network:
+  threshold_percentile: 75
+  metrics:
+    - strength
+    - betweenness
+    - eigenvector
+    - clustering
+    - modularity
+    - participation_coef
+
+bad_channel_detection:
+  flatline_threshold: 1.0e-7
+  kurtosis_threshold: 5.0
+  line_noise_ratio_threshold: 4.0
+  variance_zscore_threshold: 3.0
+
+artifacts:
+  amplitude_threshold_uv: 1000.0
+  gradient_threshold_uv: 200.0
+  window_sec: 1.0
+  overlap: 0.5
+  min_clean_duration_sec: 2.0
+  use_ica: false
+  ica_n_components: 20
+  ica_max_iter: 500
+
+recruitment:
+  soz_roi: left_hippocampus
+  min_onset_snr: 2.0
+  velocity_min_distance_mm: 5.0
+  interictal_buffer_sec: 10.0
+
+cross_correlation:
+  max_lag_ms: 500.0
+  min_correlation: 0.1
+
+directional:
+  method: psi
+  n_fft: 512
+  band: [30, 100]
+
+pac:
+  phase_band: [4, 8]
+  amp_band: [30, 100]
+  method: tort
+  n_bins: 18
+
+hub_detection:
+  threshold_percentile: 75.0
+  weight_strength: 0.4
+  weight_betweenness: 0.3
+  weight_participation: 0.3
+  connector_threshold: 0.3
+
+hfo:
+  ripple_band: [80, 250]
+  fast_ripple_band: [250, 500]
+  min_duration_ms: 20.0
+  max_duration_ms: 500.0
+  min_cycles: 4
+  threshold_sd: 3.0
+  merge_gap_ms: 10.0
+  min_peak_amplitude_sd: 3.0
+
+paths:
+  bids_root: data/raw
+  derivatives: data/derivatives
+  metadata: data/metadata
+  figures: figures
+  results: results
