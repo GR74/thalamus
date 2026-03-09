@@ -1,0 +1,9 @@
+nucleus	metric	spearman_rho	p_value
+ANT	onset_latency		
+ANT	peak_gamma		
+CM	onset_latency		
+CM	peak_gamma		
+MD	onset_latency		
+MD	peak_gamma		
+PuM	onset_latency		
+PuM	peak_gamma		

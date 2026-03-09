@@ -25,8 +25,9 @@ Thumbs.db
 # Pytest
 .pytest_cache/
 
-# Generated data/results/figures
+# Large generated data & figures (too big for GitHub)
 data/
 figures/
-results/
+
+# Null file
 nul

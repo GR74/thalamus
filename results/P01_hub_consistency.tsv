@@ -1,0 +1,5 @@
+nucleus	seizure_0	seizure_1	seizure_2	hub_proportion
+ANT	False	True	True	0.6666666666666666
+CM	True	False	False	0.3333333333333333
+MD	True	True	True	1.0
+PuM	True	True	True	1.0

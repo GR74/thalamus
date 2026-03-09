@@ -1,0 +1,40 @@
+=== Onset Detection Validation ===
+  True onsets:      42
+  Detected onsets:  32
+  MAE:              5.039 s
+  Median AE:        3.743 s
+  Precision:        31.25%
+  Recall:           76.19%
+  Per-channel errors (s):
+          ANT1-ANT2: +0.668
+          ANT2-ANT3: +0.203
+            CM1-CM2: +0.932
+            CM2-CM3: +0.139
+            LA1-LA2: +3.184
+            LA2-LA3: -0.357
+            LA3-LA4: +7.721
+            LA4-LA5: +2.340
+            LF1-LF2: +5.774
+            LF2-LF3: +9.812
+            LF3-LF4: +5.217
+            LF4-LF5: +2.893
+            LH1-LH2: +1.315
+            LH2-LH3: +0.341
+            LH3-LH4: +0.271
+            LH4-LH5: +0.205
+            LI1-LI2: +7.284
+            LI2-LI3: +10.684
+            LI3-LI4: +5.620
+            LI4-LI5: +4.530
+            LP1-LP2: +4.549
+            LP2-LP3: +6.281
+            LP3-LP4: -32.055
+            LP4-LP5: +5.871
+            LT1-LT2: +8.905
+            LT2-LT3: +4.303
+            LT3-LT4: -8.952
+            LT4-LT5: +1.071
+            MD1-MD2: +0.849
+            MD2-MD3: +0.409
+          PuM1-PuM2: +1.237
+          PuM2-PuM3: -17.261

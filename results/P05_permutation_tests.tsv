@@ -1,0 +1,17 @@
+roi	metric	comparison	observed_diff	p_value	significant
+ANT	node_strength	pre-onset vs onset	0.0	1.0	False
+ANT	node_strength	onset vs propagation	0.0	1.0	False
+ANT	participation_coef	pre-onset vs onset	0.0	1.0	False
+ANT	participation_coef	onset vs propagation	0.0	1.0	False
+PuM	node_strength	pre-onset vs onset	0.0	1.0	False
+PuM	node_strength	onset vs propagation	0.0	1.0	False
+PuM	participation_coef	pre-onset vs onset	0.0	1.0	False
+PuM	participation_coef	onset vs propagation	0.0	1.0	False
+CM	node_strength	pre-onset vs onset	0.0	1.0	False
+CM	node_strength	onset vs propagation	0.0	1.0	False
+CM	participation_coef	pre-onset vs onset	0.0	1.0	False
+CM	participation_coef	onset vs propagation	0.0	1.0	False
+MD	node_strength	pre-onset vs onset	0.0	1.0	False
+MD	node_strength	onset vs propagation	0.0	1.0	False
+MD	participation_coef	pre-onset vs onset	0.0	1.0	False
+MD	participation_coef	onset vs propagation	0.0	1.0	False

@@ -1,0 +1,13 @@
+metric	value
+n_seizures	3
+mean_onset_consistency	0.5277271968348003
+overall_onset_icc	-0.32566476171325287
+recruitment_order_rho	0.4727272727272727
+mean_thalamic_latency_icc	0.4771112122338988
+overall_thalamic_latency_icc	-0.3222729502249444
+mean_hub_proportion	0.75
+most_consistent_hub	MD
+most_consistent_hub_proportion	1.0
+least_consistent_hub	CM
+least_consistent_hub_proportion	0.3333333333333333
+overall_reproducibility_score	0.5603005113580839

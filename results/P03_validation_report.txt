@@ -1,0 +1,21 @@
+=== Onset Detection Validation ===
+  True onsets:      42
+  Detected onsets:  13
+  MAE:              4.828 s
+  Median AE:        4.010 s
+  Precision:        0.00%
+  Recall:           30.95%
+  Per-channel errors (s):
+          ANT1-ANT2: +5.010
+          ANT2-ANT3: +2.648
+            CM1-CM2: +4.838
+            CM2-CM3: +4.170
+            LF4-LF5: +12.237
+            LH1-LH2: +2.695
+            LH2-LH3: +2.436
+            LH3-LH5: +1.071
+                LH4: +1.902
+            MD1-MD2: +4.665
+            MD2-MD3: +4.010
+          PuM1-PuM2: +13.710
+          PuM2-PuM3: +3.369

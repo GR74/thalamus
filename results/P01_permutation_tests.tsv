@@ -1,0 +1,17 @@
+roi	metric	comparison	observed_diff	p_value	significant	effect_size	p_value_corrected	fdr_significant
+ANT	node_strength	pre-onset vs onset	1.078665560277711	0.0	True	5.2594991325841765	0.0	True
+ANT	node_strength	onset vs propagation	0.9136865703621879	0.0	True	1.7236827340919278	0.0	True
+ANT	participation_coef	pre-onset vs onset	-0.4527090897965612	0.0	True	-3.338902960152371	0.0	True
+ANT	participation_coef	onset vs propagation	0.07373744216295258	0.338	False	0.3857487336081471	0.3610666666666667	False
+PuM	node_strength	pre-onset vs onset	1.0861859506195677	0.0	True	5.452675167493824	0.0	True
+PuM	node_strength	onset vs propagation	1.22854931865974	0.0	True	2.0283305552664386	0.0	True
+PuM	participation_coef	pre-onset vs onset	-0.4517810827677085	0.0	True	-3.3628974273388867	0.0	True
+PuM	participation_coef	onset vs propagation	0.07482218374008864	0.3385	False	0.38722949678537405	0.3610666666666667	False
+CM	node_strength	pre-onset vs onset	1.167482451552392	0.0	True	4.469544092834834	0.0	True
+CM	node_strength	onset vs propagation	1.3497835038385042	0.0	True	2.9931712897801463	0.0	True
+CM	participation_coef	pre-onset vs onset	-0.44795287580646753	0.0	True	-3.2730258440813604	0.0	True
+CM	participation_coef	onset vs propagation	0.07630860315822392	0.303	False	0.39186227966616494	0.3610666666666667	False
+MD	node_strength	pre-onset vs onset	0.9502623653139122	0.0	True	3.370618839375188	0.0	True
+MD	node_strength	onset vs propagation	1.5404474573442712	0.0	True	2.718555074231386	0.0	True
+MD	participation_coef	pre-onset vs onset	-0.43706047006631943	0.0	True	-3.078415691407033	0.0	True
+MD	participation_coef	onset vs propagation	0.05992606360002971	0.3895	False	0.30269101935754983	0.3895	False

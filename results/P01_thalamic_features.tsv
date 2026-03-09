@@ -1,0 +1,2 @@
+patient_id	mean_thal_onset_latency	earliest_thal_onset_latency	mean_thal_strength_onset	mean_thal_strength_prop	max_thal_betweenness	mean_thal_participation	thal_cortex_conn_onset	n_thal_detected	thal_recruitment_span	engel_class
+P01	-1.829000000000013	-8.238000000000007	2.1552589036291465	3.4133756161803226	0.41666666666666663	0.11791475200885197	0.4086677996480527	4.0	8.620999999999988	II
